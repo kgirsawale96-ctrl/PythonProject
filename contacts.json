@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "phone": "(555) 123-4567",
+    "email": "john.doe@email.com",
+    "address": "123 Main St, New York, NY 10001"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "phone": "(555) 987-6543",
+    "email": "jane.smith@email.com",
+    "address": "456 Oak Ave, Los Angeles, CA 90001"
+  },
+  {
+    "id": 3,
+    "name": "Bob Johnson",
+    "phone": "(555) 456-7890",
+    "email": "bob.johnson@email.com",
+    "address": "789 Pine Rd, Chicago, IL 60601"
+  },
+  {
+    "id": 4,
+    "name": "Kalyani Girsawale",
+    "phone": "(987) 654-3210",
+    "email": "kalyani@gmail.com",
+    "address": "Friends Colony"
+  },
+  {
+    "id": 5,
+    "name": "Rutuja Masharkar",
+    "phone": "(978) 659-4327",
+    "email": "rutuja@gmail.com",
+    "address": "Friends Colony"
+  },
+  {
+    "id": 6,
+    "name": "Khushal Dhakate",
+    "phone": "(775) 960-7432",
+    "email": "khushal@gmail.com",
+    "address": "Friends Colony"
+  },
+  {
+    "id": 7,
+    "name": "Manoj Jaybhaye",
+    "phone": "(876) 599-0325",
+    "email": "manoj@gmail.com",
+    "address": "Fetri"
+  },
+  {
+    "id": 8,
+    "name": "Tanushri Dewase",
+    "phone": "(908) 756-4934",
+    "email": "tanushri@gmail.com",
+    "address": "Fetri"
+  },
+  {
+    "id": 9,
+    "name": "Vatsal Maske",
+    "phone": "(659) 993-4943",
+    "email": "vatsal@gmail.com",
+    "address": "Kamptee"
+  },
+  {
+    "id": 10,
+    "name": "Vedant Mankar",
+    "phone": "(885) 762-0887",
+    "email": "vedant@gmail.com",
+    "address": "Koradi"
+  }
+]

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📞 Contact Book</h1>
+            <p>A simple contact management system</p>
+        </header>
+
+        <main>
+            <!-- Search Section -->
+            <section class="search-section">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search by name or phone number...">
+                    <button id="searchBtn" onclick="searchContacts()">🔍 Search</button>
+                    <button id="clearSearchBtn" onclick="clearSearch()">❌ Clear</button>
+                </div>
+            </section>
+
+            <!-- Add Contact Section -->
+            <section class="add-contact-section">
+                <h2>Add New Contact</h2>
+                <form id="addContactForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="addName">Name *</label>
+                            <input type="text" id="addName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="addPhone">Phone *</label>
+                            <input type="tel" id="addPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="addEmail">Email</label>
+                            <input type="email" id="addEmail">
+                        </div>
+                        <div class="form-group">
+                            <label for="addAddress">Address</label>
+                            <input type="text" id="addAddress">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">➕ Add Contact</button>
+                </form>
+            </section>
+
+            <!-- Contacts Table Section -->
+            <section class="contacts-section">
+                <h2>All Contacts</h2>
+                <div class="table-container">
+                    <table id="contactsTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Phone</th>
+                                <th>Email</th>
+                                <th>Address</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="contactsTableBody">
+                            <!-- Contacts will be loaded here -->
+                        </tbody>
+                    </table>
+                    <div id="noContactsMessage" class="no-contacts" style="display: none;">
+                        <p>No contacts found. Add your first contact above!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Edit Contact Modal -->
+        <div id="editModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeEditModal()">&times;</span>
+                <h2>Edit Contact</h2>
+                <form id="editContactForm">
+                    <input type="hidden" id="editContactId">
+                    <div class="form-group">
+                        <label for="editName">Name *</label>
+                        <input type="text" id="editName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editPhone">Phone *</label>
+                        <input type="tel" id="editPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editEmail">Email</label>
+                        <input type="email" id="editEmail">
+                    </div>
+                    <div class="form-group">
+                        <label for="editAddress">Address</label>
+                        <input type="text" id="editAddress">
+                    </div>
+                    <div class="modal-buttons">
+                        <button type="submit" class="btn btn-primary">💾 Save Changes</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeEditModal()">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Delete Confirmation Modal -->
+        <div id="deleteModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeDeleteModal()">&times;</span>
+                <h2>⚠️ Confirm Delete</h2>
+                <p>Are you sure you want to delete this contact?</p>
+                <p><strong id="deleteContactName"></strong></p>
+                <div class="modal-buttons">
+                    <button class="btn btn-danger" onclick="confirmDelete()">🗑️ Delete</button>
+                    <button class="btn btn-secondary" onclick="closeDeleteModal()">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loadingSpinner" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+
+        <!-- Success/Error Messages -->
+        <div id="messageContainer" class="message-container"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Contact Book Project | College Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
